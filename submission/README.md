@@ -4,12 +4,12 @@ Phiên bản: CVAT 2.75.0, dms_lab 1.1.0, guideline `dms-lab-v1.1`.
 
 ## Thành viên và đóng góp
 
-| Thành viên | GitHub | Đóng góp |
-|---|---|---|
-| Hoàng Kim Chi | Cheese1501 | Annotator B: gán và rà soát C2 (480 state frames, 3 ảnh synthetic và 1 ảnh LaPa), kiểm tra Before/After, xử lý lỗi annotation, lập Review Log và viết báo cáo C2. |
-| Phạm Gia Bách | bachpham2611 | Rà soát bản replica C1 (480 state frames và 150 landmark), đối chiếu kết quả Agreement, phối hợp phân xử các trường hợp bất đồng và xác nhận kết quả QC. |
-| manhdepzai123 | manhdepzai123 | Annotator C: gán và rà soát C3 (480 state frames, 3 ảnh synthetic và 1 ảnh LaPa), kiểm tra Before/After, xử lý visibility_reason và lập Review Log C3. |
-| Hoàng Quang Quyền | quyenhoang0712 | Annotator A và Data Engineer: gán và rà soát C1 (480 state frames, 3 ảnh synthetic và 1 ảnh LaPa), tổng hợp dữ liệu nhóm, Normalize, Automated QC, Agreement, Adjudication, QC Form, QC Verdict, báo cáo tổng hợp và hoàn thiện hồ sơ submission. |
+| Vai | Thành viên | GitHub | Đóng góp |
+|---|---|---|---|
+| A | Hoàng Quang Quyền | quyenhoang0712 | Annotator A và Data Engineer: gán c1 (480 state frames, 3 ảnh synthetic, 1 ảnh LaPa); gom ZIP cả nhóm, chạy Normalize và Automated QC (before/after), Agreement, phiếu QC, QC verdict; viết báo cáo tổng hợp và hoàn thiện `submission/`. |
+| B | Hoàng Kim Chi | Cheese1501 | Annotator B: gán c2 (480 state frames, 3 ảnh synthetic, 1 ảnh LaPa); rà soát flag before/after, sửa lỗi annotation, lập review log và viết phần báo cáo C2. |
+| C | Hồ Đăng Mạnh | manhdepzai123 | Annotator C: gán c3 (480 state frames, 3 ảnh synthetic, 1 ảnh LaPa); rà soát flag before/after, lập review log và viết phần báo cáo C3. |
+| D | Phạm Gia Bách | bachpham2611 | Annotator độc lập: gán lại c1 bản replica `-r2` (480 state frames, 150 điểm landmark trên 3 ảnh synthetic); đối chiếu Agreement, phối hợp phân xử các bất đồng và xác nhận kết quả QC. |
 
 ## Lệnh chạy lại
 
