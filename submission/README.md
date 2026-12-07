@@ -13,9 +13,14 @@ Phiên bản: CVAT 2.75.0, dms_lab 1.1.0, guideline `dms-lab-v1.1`.
 
 ## Lệnh chạy lại
 
-_(Nhóm bổ sung khi gộp đủ 6 ZIP: `normalize`, `check`, `compare --intersect`, `qc`.)_
+    for phase in before after overlap; do
+      python -m dms_lab normalize --input submission/exports/$phase --manifest submission/manifest --out work/$phase
+      python -m dms_lab check --input work/$phase --out reports/$phase
+    done
 
-Phần c2: xem mục 6 của [report_c2.md](report_c2.md).
+    python -m dms_lab compare --ref work/after --pred work/overlap --intersect --out work/agreement_new.json
+
+    python -m dms_lab qc --input submission/qc/qc_input_after.yaml --before submission/qc/qc_input_before.yaml --out work/qc_summary_new.json
 
 ## QC Final Results
 

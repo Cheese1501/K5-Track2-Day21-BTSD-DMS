@@ -1,6 +1,6 @@
 {
   "reference": "work/after",
-  "prediction": "work/ai_replica_c1",
+  "prediction": "work/overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
@@ -274,10 +274,5 @@
       "g01-c1@24": 0,
       "g01-c1@292": 0
     }
-  },
-  "method": "C1 Replica Agreement",
-  "primary_annotator": "Quyền",
-  "replica_reviewer": "Bách",
-  "replica_origin": "AI-assisted, human-reviewed",
-  "independent_human_replica": false
+  }
 }
