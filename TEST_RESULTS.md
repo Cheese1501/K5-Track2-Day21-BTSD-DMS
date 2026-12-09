@@ -196,3 +196,9 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+## Kiểm tra môi trường nhóm g01 (2026-12-07)
+
+- `python -m pytest -q` trên Windows với `PYTHONUTF8=1`: 78 passed, 7 skipped, exit 0. Lần chạy với mã hóa mặc định cp1252 lỗi khi đọc báo cáo HTML UTF-8.
+- `python -m dms_lab preflight --config config/lab.yaml --cvat off`: exit 0, 0 FAIL, 5 WARN (FFmpeg/FFprobe chưa có trên PATH và chưa có ba sidecar prepare).
+- `python -m dms_lab demo rehearse --mode offline`: PASS, exit 0, dùng fixture demo.
